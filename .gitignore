@@ -1,0 +1,11 @@
+.pandaedavenv/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/processed/
+
+.vscode/
+
+.emv
